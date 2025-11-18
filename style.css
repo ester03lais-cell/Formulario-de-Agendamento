@@ -1,0 +1,520 @@
+*{font-family: Montserrat;}
+
+body{
+    background: #eaeae7;
+}
+
+header {
+    text-align: center; 
+}
+
+.opcional{
+    font-size: 12px;
+    color: #696969;
+}
+
+.obrigatorio{
+    color: #b03a3a;
+}
+
+.container {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.container img {
+    max-width: 800px;
+    border: 1px solid #c6c6c6;
+    border-radius: 10px 10px 10px 10px;
+    -webkit-border-radius: 10px 10px 10px 10px;
+    -moz-border-radius: 10px 10px 10px 10px;
+    margin-top: 10px;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.label{
+    font-size: 12px;    
+}
+
+.grupo{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #c6c6c6;
+    background: #ffffff;
+    width: fit-content;
+    box-shadow: 0px 10px 5px 0px rgba(0,0,0,0.25);
+    -webkit-box-shadow: 0px 10px 5px 0px rgba(0,0,0,0.25);
+    -moz-box-shadow: 0px 10px 5px 0px rgba(0,0,0,0.25);
+    margin: 30px;
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px 10px 10px 10px;
+    -webkit-border-radius: 10px 10px 10px 10px;
+    -moz-border-radius: 10px 10px 10px 10px;
+    color: #383838;
+}
+
+select{
+    margin-bottom: 12px;
+    margin-top: 5px;
+    width: 700px;
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: 1px solid #c6c6c6;
+    width: 100%;
+}
+
+input{
+    margin-top: 5px;
+    margin-bottom: 15px;
+    width: 700px;
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: 1px solid #c6c6c6;
+}
+
+h1{
+    color: #5e6056;
+    display: flex;
+    font-weight: 500;
+    justify-content: center;
+    text-transform: uppercase;
+    font-size: 25px;
+}
+
+h3{
+    color: #998f24;
+    font-size: 22px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+button{
+    background-color: #797223;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 18px;
+    border: 1px solid #555454;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    padding: 10px 20px;
+}
+
+.botao-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+button:hover {
+    background-color: #302d0e;
+}
+
+.erro {
+    color: #b03a3a;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+  
+
+    header h1 {
+        font-size: 1.1rem;
+    }
+
+    .formulario {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+        width: 100%;         
+        max-width: 800px;    
+        padding: 0 15px;     
+        box-sizing: border-box;
+}
+
+    input, select {
+        margin-top: 5px;
+        margin-bottom: 15px;
+        width: 100%;         
+        max-width: 700px;    
+        border-radius: 8px;
+        padding: 10px 20px;
+        border: 1px solid #c6c6c6;
+        box-sizing: border-box;
+    }
+   
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header .container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1rem;
+    }
+
+    header img {
+        max-width: 120px;
+    }
+
+
+    label {
+        font-size: 0.9rem;
+    }
+
+    .formulario {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+        width: 100%;         
+        max-width: 800px;   
+        padding: 0 15px;    
+        box-sizing: border-box;
+}
+
+    input, select {
+        margin-top: 5px;
+        margin-bottom: 15px;
+        width: 100%;         
+        max-width: 700px;    
+        border-radius: 8px;
+        padding: 10px 20px;
+        border: 1px solid #c6c6c6;
+        box-sizing: border-box;
+    }
+
+    button {
+        width: 100%;
+        font-size: 1rem;
+        padding: 12px;
+    }
+    
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header .container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+}
+
+@media (prefers-color-scheme: dark){
+
+*{font-family: Montserrat;}
+
+body{
+    background: #303030;
+}
+
+header {
+    text-align: center; 
+}
+
+.opcional{
+    font-size: 12px;
+    color: #696969;
+}
+
+.obrigatorio{
+    color: #b03a3a;
+}
+
+.container {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.container img {
+    max-width: 800px;
+    border: 1px solid #c6c6c6;
+    border-radius: 10px 10px 10px 10px;
+    -webkit-border-radius: 10px 10px 10px 10px;
+    -moz-border-radius: 10px 10px 10px 10px;
+    margin-top: 10px;
+}
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.label{
+    font-size: 12px;
+}
+
+label{
+    color: #f7fae4; 
+}
+
+.grupo{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #c6c6c6;
+    background: #43443d;
+    width: fit-content;
+    box-shadow: 0px 10px 5px 0px rgba(0,0,0,0.25);
+    -webkit-box-shadow: 0px 10px 5px 0px rgba(0,0,0,0.25);
+    -moz-box-shadow: 0px 10px 5px 0px rgba(0,0,0,0.25);
+    margin: 30px;
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px 10px 10px 10px;
+    -webkit-border-radius: 10px 10px 10px 10px;
+    -moz-border-radius: 10px 10px 10px 10px;
+}
+
+select{
+    margin-bottom: 12px;
+    margin-top: 5px;
+    width: 700px;
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: 1px solid #c6c6c6;
+    width: 100%;
+    background-color: #6d6d6d;
+                                     
+}
+
+input{
+    margin-top: 5px;
+    margin-bottom: 15px;
+    width: 700px;
+    border-radius: 8px;
+    padding: 10px 20px;
+    border: 1px solid #c6c6c6;
+    background-color: #6d6d6d;
+}
+
+input::placeholder {
+    color: #afaeae;
+}
+
+h1{
+    color: #f0eeb3;
+    display: flex;
+    font-weight: 500;
+    justify-content: center;
+    text-transform: uppercase;
+    font-size: 25px;
+}
+
+h3{
+    color: #f0eeb3;
+    font-size: 22px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+button{
+    background-color: #797223;
+    color: #ffffff;
+    border-radius: 8px;
+    font-size: 18px;
+    border: 1px solid #555454;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    padding: 10px 20px;
+}
+
+.botao-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+button:hover {
+    background-color: #302d0e;
+}
+
+.erro {
+    color: #b03a3a;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+@media (max-width: 768px) {
+  
+
+    header h1 {
+        font-size: 1.1rem;
+    }
+
+    .formulario {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+        width: 100%;         
+        max-width: 800px;    
+        padding: 0 15px;     
+        box-sizing: border-box;
+}
+
+    input, select {
+        margin-top: 5px;
+        margin-bottom: 15px;
+        width: 100%;         
+        max-width: 700px;    
+        border-radius: 8px;
+        padding: 10px 20px;
+        border: 1px solid #c6c6c6;
+        box-sizing: border-box;
+    }
+   
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header .container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1rem;
+    }
+
+    header img {
+        max-width: 120px;
+    }
+
+
+    label {
+        font-size: 0.9rem;
+
+    }
+
+    .formulario {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+        width: 100%;         
+        max-width: 800px;   
+        padding: 0 15px;    
+        box-sizing: border-box;
+}
+
+    input, select {
+        margin-top: 5px;
+        margin-bottom: 15px;
+        width: 100%;         
+        max-width: 700px;    
+        border-radius: 8px;
+        padding: 10px 20px;
+        border: 1px solid #c6c6c6;
+        box-sizing: border-box;
+    }
+
+    button {
+        width: 100%;
+        font-size: 1rem;
+        padding: 12px;
+    }
+    
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+* {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+header .container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+}
+
+}
